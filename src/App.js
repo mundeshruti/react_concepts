@@ -1,4 +1,5 @@
 import { Suspense, lazy } from 'react';
+import MyTable from './Components/DataGrids.js/DatagridExport';
 
 // Lazy loading components
 const List = lazy(() => import('./Components/List'));
@@ -83,6 +84,7 @@ function App() {
       </Suspense>
 
       <hr />
+      <MyTable/>
     </div>
   );
 }
